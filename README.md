@@ -37,3 +37,10 @@ triangles (not packings); searches of Erdős Problem a Day and
 Zenodo for Dec-2026 #76 deposits located a Lean formalisation of
 the Gruslys–Letzter theorem (Dec 2026) but no finite table; the
 finite values are in any case known since 2001 as declared above.
+
+## Reviewer note (Erdős Problem a Day review, 2026-12-27, submission i8cwbb: VERIFIED)
+
+Verified as a recomputation (both programs pass in the review); since
+these values are already published (Erdős–Faudree–Gould–Jacobson–Lehel
+2001, declared above), this adds little to the problem, as the reviewer
+notes. No novelty is claimed. Still finite/partial, no prize.
